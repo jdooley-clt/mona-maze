@@ -19,11 +19,11 @@
     "three": "0.187.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.65.0",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
     "esbuild": "0.28.2",
-    "fontverter": "2.0.0",
+    "fontverter": "2.1.0",
     "harfbuzzjs": "1.6.4",
-    "subset-font": "2.9.0"
+    "subset-font": "2.10.0"
   }
 }
