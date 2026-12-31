@@ -16,7 +16,7 @@
     "dist/mona-merge-maze.html": 830000
   },
   "dependencies": {
-    "three": "0.187.0"
+    "three": "0.188.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",
